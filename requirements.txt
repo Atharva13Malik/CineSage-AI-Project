@@ -1,0 +1,35 @@
+# LangChain / GenAI Core
+langchain
+langchain-core
+langchain-community
+langgraph
+
+# LLM Providers
+langchain-openai
+langchain-google-genai
+langchain-groq
+langchain-mistralai
+
+# Environment / Configuration
+python-dotenv
+
+# RAG / Documents
+langchain-text-splitters
+pypdf
+
+# Embeddings / Vector Store
+chromadb
+langchain-chroma
+sentence-transformers
+
+# Hugging Face
+langchain-huggingface
+transformers
+
+# Tokenization / HTTP
+tiktoken
+requests
+
+# Backend / Deployment
+fastapi
+uvicorn
